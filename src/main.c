@@ -9,7 +9,7 @@ int main(int argc, char* argv[]) {
     }
 
     if (strcmp(argv[1], "--version") == 0 || strcmp(argv[1], "-v") == 0) {
-        printf("Panda Tools Suite\nVersion 0.1\n");
+        printf("Panda Tools Suite\nVersion 0.1.0\n");
         return 0;
     }
 
